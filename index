@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>みんなの日本語 学習サイト</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>みんなの日本語 初級Ⅰ</h1>
+    <nav>
+        <ul>
+            <li><a href="lesson01.html">第1課：わたしはマイク・ミラーです。</a></li>
+            <li><a href="lesson02.html">第2課：これは辞書です。</a></li>
+            <li><a href="lesson03.html">第3課：ここは食堂です。</a></li>
+        </ul>
+    </nav>
+</body>
+</html>
